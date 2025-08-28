@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPECTRE XIT</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #000000, #050505);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+    }
+
+    header img {
+      width: 200px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px #00fff7;
+    }
+
+    h1 {
+      font-size: 3rem;
+      text-shadow: 0 0 20px #00fff7;
+      margin-top: 20px;
+    }
+
+    .loja, .contato, .discord {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .loja h2, .contato h2, .discord h2 {
+      font-size: 2rem;
+      color: #00fff7;
+      text-shadow: 0 0 10px #00fff7;
+    }
+
+    .produtos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .produto {
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #00fff7;
+      width: 250px;
+      transition: transform 0.3s ease;
+    }
+
+    .produto:hover {
+      transform: scale(1.05);
+    }
+
+    .produto h3 {
+      margin: 0;
+      font-size: 1.4rem;
+      color: #00fff7;
+    }
+
+    .produto p {
+      margin: 10px 0;
+    }
+
+    .produto button {
+      padding: 10px 20px;
+      background: #00fff7;
+      color: black;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .produto button:hover {
+      background: #00bfbf;
+    }
+
+    .discord a, .contato a {
+      background: #00fff7;
+      padding: 15px 25px;
+      display: inline-block;
+      margin-top: 20px;
+      color: black;
+      font-weight: bold;
+      border-radius: 5px;
+      text-decoration: none;
+      box-shadow: 0 0 10px #00fff7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      color: #777;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .produto {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Logo Spectre">
+    <h1>SPECTRE XIT - LOJA</h1>
+  </header>
+
+  <section class="loja">
+    <h2>PLANOS VIP</h2>
+    <div class="produtos">
+      <div class="produto">
+        <h3>1 Dia</h3>
+        <p>R$5,00</p>
+        <button onclick="abrirChat('1 Dia')">Comprar</button>
+      </div>
+      <div class="produto">
+        <h3>1 Semana</h3>
+        <p>R$10,00</p>
+        <button onclick="abrirChat('1 Semana')">Comprar</button>
+      </div>
+      <div class="produto">
+        <h3>1 Mês</h3>
+        <p>R$15,00</p>
+        <button onclick="abrirChat('1 Mês')">Comprar</button>
+      </div>
+      <div class="produto">
+        <h3>Permanente</h3>
+        <p>R$25,00</p>
+        <button onclick="abrirChat('Permanente')">Comprar</button>
+      </div>
+      <div class="produto">
+        <h3>Projeto Especial</h3>
+        <p>R$25,00 a R$11111111111</p>
+        <button onclick="abrirChat('Projeto Especial')">Solicitar</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="discord">
+    <h2>ENTRE NO NOSSO DISCORD</h2>
+    <a href="https://discord.gg/VCZPQFFKwU" target="_blank">Entrar no Discord</a>
+  </section>
+
+  <section class="contato">
+    <h2>PEÇA SEU PROJETO PERSONALIZADO</h2>
+    <p>Fale diretamente com o dono para criar seu projeto exclusivo.</p>
+    <a href="https://discord.gg/VCZPQFFKwU" target="_blank">Solicitar Projeto</a>
+  </section>
+
+  <footer>
+    &copy; 2025 SPECTRE XIT - Todos os direitos reservados.
+  </footer>
+
+  <script>
+    function abrirChat(plano) {
+      alert('Você escolheu: ' + plano + '. Vamos te redirecionar para o Discord!');
+      window.open('https://discord.gg/VCZPQFFKwU', '_blank');
+    }
+  </script>
+
+</body>
+</html>
